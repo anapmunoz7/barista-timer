@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pomodoro Barista</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      
+      <!--Basically a container around your entire timer screen to hide!-->
+      <div id="timerScreen">
+          <p>Study Session</p>
+
+        <div class = "timer-box">
+              <div id ="espressoLayer"></div>
+              <div id="milkLayer"></div>
+              <div id="foamLayer"></div>
+          
+
+          <div id="timer">25:00</div>
+        </div>
+          <div class = "timer-buttons">
+            <button id ="menuBtn">Menu</button>
+            <button id="startBtn">Brew</button>
+            <button id="pauseBtn">Cool Down</button>
+            <button id="restartBtn">Refill</button>
+          </div>
+        </div>
+
+      <!--SHOP SCREEN-->
+      <div id = "menuScreen"> <!--the whole cafe/ menu page -->
+         <h1>Recipes</h1>
+
+         <h2>Caffeine</h2>
+        <div class = "menu-items">
+            <div class = "menu-card">
+                <h3>Iced Latte</h3>
+                <button class = "brew-btn" data-recipe ="icedLatte">Brew</button>
+            </div>
+
+            <div class = "menu-card">
+              <h3>Cappuccino</h3>
+              <button class = "brew-btn" data-recipe="cappuccino">Brew</button>
+            </div>
+
+            <div class="menu-card">
+              <h3>Mocha</h3>
+              <button class = "brew-btn" data-recipe="mocha">Brew</button>
+            </div>
+
+            <div class="menu-card">
+              <h3>Americano</h3>
+              <button class = "brew-btn" data-recipe="americano">Brew</button>
+            </div>
+
+            <div class="menu-card">
+              <h3>Matcha</h3>
+              <button class = "brew-btn" data-recipe="matcha">Brew</button>
+            </div>
+
+        </div>
+
+        <button id = "backBtn">Back</button>
+
+      </div> <!--closes menuScreen-->
+    </div>    <!--closes app-->
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
