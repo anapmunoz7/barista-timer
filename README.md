@@ -1,160 +1,61 @@
-## Electron App Template 
+# Barista Timer ☕️
 
-**IMPORTANT:** Click & open README.md for full instruction. The preview gets cut off. 
+A coffee-themed Pomodoro productivity tool built with JavaScript, HTML, CSS, and Electron.
 
-A simple ElectronJS starter template for building desktop applications using HTML, CSS, and JavaScript.
+## About
 
-This repo is part of my YouTube tutorial on setting up your very first Electron desktop app. It’s designed to be simple, beginner-friendly, and easy to customize for any project.
+Barista Timer is a Pomodoro-style productivity tool designed to help users stay focused during study sessions through timed work and break periods.
 
----
+I originally created this project in **December 2025** as a simple Pomodoro timer to practice JavaScript, HTML, and CSS. The original version was a basic timer with a straightforward interface.
 
-## Tutorial Video
+I recently revisited the project and began substantially improving it, transforming the original Pomodoro timer into a coffee-themed productivity application. I redesigned the interface, added the coffee brewing concept and interactive brewing screens, and continued developing the timer functionality while experimenting with Electron.
 
-This repo is a part of my Youtube video tutorial on how to set up your very first desktop application. See the video here: https://www.youtube.com/watch?v=btxGSJ3Dh8E&t=373s
+The project originally started from an Electron application template, which I used as a starting point for the application's structure. I substantially modified the template and developed the application's UI, styling, interactions, and timer functionality.
 
-This repo is only for the basic Electron template that you can clone to build whatever you want. But if you're interested in a beginner demonstration tutorial too, see this repositary for a simple Calendar Widget: https://github.com/nasha-wanich/little-calendar 
+## Features
 
----
+* ⏱️ Countdown timer functionality
+* 🔄 Multiple timer modes for focused work and breaks
+* ▶️ Start and pause controls
+* 🔁 Restart functionality
+* ☕ Coffee-themed productivity interface
+* ☕ Interactive coffee brewing screens
+* 🎨 Custom user interface and styling
+* 🖱️ Interactive buttons and controls
 
-## What’s Included
+## Technologies
 
-- Basic Electron setup
-- Single window configuration
-- Frameless, non-resizable window
-- Draggable app window using CSS
-- Plain HTML / CSS / JavaScript (no frameworks)
+* **JavaScript** — timer logic and user interactions
+* **HTML** — application structure
+* **CSS** — styling and interface design
+* **Electron** — desktop application framework
+* **Git / GitHub** — version control
 
-You can now customize the UI, add features, or turn this into any desktop app you want.
+## What I'm Learning
 
----
+Through this project, I am practicing:
 
-## What this template is for 
+* JavaScript DOM manipulation
+* Event listeners and user interactions
+* Countdown timer logic
+* Managing application state
+* HTML and CSS UI development
+* Electron desktop application development
+* Debugging and troubleshooting
+* Git and GitHub version control
 
-This template is great if you are:
+## Project Evolution
 
-- New to ElectronJS
-- A designer or frontend developer exploring desktop apps
-- Building quick prototypes or side projects
-- Looking for a clean starting point without extra complexity
+**December 2025 — Initial Version**
 
-If you’re looking for a guided beginner project after setting up this template, check out this calendar demo repo: https://github.com/nasha-wanich/little-calendar
+Created a simple Pomodoro timer as a personal project to practice JavaScript, HTML, and CSS. The original version focused primarily on implementing countdown functionality and a basic user interface.
 
----
+**2026 — Current Development**
 
-## Project Structure
+Revisited the project and began transforming the original timer into a coffee-themed productivity application. I redesigned the interface, introduced coffee brewing concepts and interactive screens, and continued improving the timer functionality and user experience.
 
-```
-electron-app-template
-├── node_modules
-├── main.js
-├──index.html
-├── styles.css
-├── script.js
-├── package.json
-└── package-lock.json
-```
+## Current Status
 
-### Core Files Explained
+🚧 **Work in progress**
 
-- **`main.js`**
-    
-    Electron’s main process. Creates the app window and loads the HTML file.
-    
-- **`index.html`**
-    
-    The main UI layout of your desktop app.
-    
-- **`styles.css`**
-    
-    Styles for your app UI, including draggable window behavior.
-    
-- **`script.js`**
-    
-    Frontend JavaScript logic for interactivity.
-    
-- **`package.json`**
-    
-    App configuration, dependencies, and run scripts.
-
-
----
-
-## Prerequisites
-
-Before using this template, make sure you have:
-
-- **Node.js**
-- **Homebrew** (macOS)
-- A code editor (VS Code recommended)
-
----
-
-## Step by step set up
-
-### 1. Install Package Managers (if you don’t have one on your computer)
-
-MacOS: Homebrew ([https://brew.sh](https://brew.sh/))
-
-Window: Chocolatey (https://chocolatey.org/install)
-
-### 2. Install Node.js
-
-You can install Node.js in two ways:
-
-### Option A: Use a package manager (mine is Homebrew which I used in the tutorial)
-
-```bash
-brew install node
-```
-
-Verify installation:
-
-```bash
-node -v
-npm -v
-```
-
-If both commands return version numbers, you’re good to go 
-
-### Option B: Download Installer
-
-Download Node.js directly from: https://nodejs.org
-
-and follow their installation instructions.
-
-
-### 3. Clone This Repo
-
-```bash
-gitclone https://github.com/nasha-wanich/electron-app-template.git
-cd electron-app-template
-```
-
-### 4. Install Dependencies
-
-```bash
-npm install
-```
-
-### 5. Run the App
-
-```bash
-npm run start
-```
-
-This will launch a simple Electron desktop window.
-
----
-
-## Next Steps
-
-- Modify `index.html` to build your app layout
-- Style your app UI in `styles.css`
-- Add your app logic in `script.js`
-- Adjust window behavior in `main.js`  (ex. size, transparency etc.)
-
----
-
-## Want a Beginner Walkthrough Project?
-
-If you want a step-by-step desktop app beginner tutorial, check out this repo where we build a calendar widget together: https://github.com/nasha-wanich/little-calendar
+The project is actively being developed. I am continuing to refine the timer functionality, improve the interface, and experiment with additional features.
